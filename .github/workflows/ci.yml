@@ -11,6 +11,8 @@ jobs:
       - uses: astral-sh/setup-uv@v3
       - run: uv venv -p 3.11 && uv pip install -r requirements.txt pytest
       - run: uv run --no-project pytest -q
+      # Undefined names and syntax errors only: catches scripts that crash on startup.
+      - run: uvx ruff@0.15 check --select F821,E9 .
   secrets:
     runs-on: ubuntu-latest
     steps:

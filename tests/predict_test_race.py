@@ -3,11 +3,11 @@ Predict Test Race with Dashboard
 Generates predictions and visualization for test_race.pdf
 """
 
+import os
 import sys
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 import json
-import os
 from datetime import datetime
 
 # Import prediction system (will need to be created/adapted for PDF input)
