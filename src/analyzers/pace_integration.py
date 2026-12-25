@@ -9,7 +9,7 @@ from src.analyzers.pace_analyzer import (
     RunningStyle
 )
 import re
-from typing import List, Dict
+from typing import Dict, List, Optional
 
 
 class PDFToPaceAnalyzer:

@@ -4,13 +4,13 @@ Build reference databases of trainers, jockeys, and horses from existing October
 These will be used for fuzzy matching to correct extraction errors.
 """
 
+import os
 import sys
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
 from src.parsers.pdf_parser import parse_pdf_file
 from src.utils.data_cleaning import clean_trainer_field, clean_jockey_field
 import json
-import os
 from collections import defaultdict
 
 # All October PP files

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Analyze what distances are run at Keeneland"""
 
+import os
 import sys
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-import os
 import glob
 from collections import Counter
 from src.parsers.tch_xml_parser import parse_tch_file

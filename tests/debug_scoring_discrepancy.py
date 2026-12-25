@@ -10,6 +10,7 @@ from src.data_loaders.statistics_loader import StatisticsLoader
 from src.analyzers.fts_analyzer import FTSAnalyzer
 from src.analyzers import racing_statistics as stats
 import json
+from datetime import datetime
 import pdfplumber
 import re
 

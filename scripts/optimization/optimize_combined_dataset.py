@@ -32,6 +32,10 @@ from sklearn.model_selection import train_test_split
 # Import the existing backtest infrastructure
 from backtest_2023_keeneland import Keeneland2023Backtester
 
+from parsers.hybrid_parser_v3 import parse_pdf_hybrid_v3
+from parsers.simd_xml_parser import SIMDXMLParser
+from parsers.tch_xml_parser import parse_tch_file
+
 # Results validator for 2025 data
 from results_validator import ResultsValidator
 
@@ -253,7 +257,7 @@ class CombinedDatasetOptimizer:
         print(f"  Validation: {len(self.val_races)} races ({(1-train_split)*100:.0f}%)")
 
         # Initialize predictor
-        self.predictor = HorseRacingPredictor()
+        self.predictor = HorseRacingPredictor()  # noqa: F821 - removed from src; use optimize_combined_dataset_v2.py
 
         # Load baseline weights
         with open('config/optimized_weights.json', 'r') as f:
